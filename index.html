@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Formulário de inscrição | Trilhas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="pagina">
+
+    <section class="coluna-form">
+      <h1>Formulário de inscrição</h1>
+      <p class="descricao">Preencha os dados abaixo para fazer sua inscrição no Programa Trilhas.</p>
+
+      <form id="form-inscricao" novalidate>
+        <h2>Informações do participante</h2>
+
+        <div class="campo">
+          <label for="nome">Nome completo</label>
+          <input type="text" id="nome" name="nome" placeholder="Maria Silva" autocomplete="name">
+          <p class="mensagem-erro" id="erro-nome"></p>
+        </div>
+
+        <div class="campo">
+          <label for="nascimento">Data de nascimento</label>
+          <input type="text" id="nascimento" name="nascimento" placeholder="DD/MM/AAAA" inputmode="numeric" maxlength="10" autocomplete="bday">
+          <p class="mensagem-erro" id="erro-nascimento"></p>
+        </div>
+
+        <div class="campo">
+          <label for="cpf">CPF</label>
+          <input type="text" id="cpf" name="cpf" placeholder="000.000.000-00" inputmode="numeric" maxlength="14">
+          <p class="mensagem-erro" id="erro-cpf"></p>
+        </div>
+
+        <div class="campo">
+          <label for="sexo">Sexo</label>
+          <select id="sexo" name="sexo">
+            <option value="">Selecione</option>
+            <option value="feminino">Feminino</option>
+            <option value="masculino">Masculino</option>
+            <option value="outro">Outro</option>
+          </select>
+          <p class="mensagem-erro" id="erro-sexo"></p>
+        </div>
+
+        <div class="campo">
+          <label for="email">E-mail</label>
+          <input type="email" id="email" name="email" placeholder="nome@exemplo.com" autocomplete="email">
+          <p class="mensagem-erro" id="erro-email"></p>
+        </div>
+
+        <div class="campo">
+          <label for="telefone">Telefone</label>
+          <input type="tel" id="telefone" name="telefone" placeholder="(98) 91234-5678" inputmode="numeric" maxlength="15" autocomplete="tel">
+          <p class="mensagem-erro" id="erro-telefone"></p>
+        </div>
+
+        <div class="campo termos-campo">
+          <div class="termos">
+            <input type="checkbox" id="termos" name="termos">
+            <label for="termos">
+              Declaro que li e concordo com os <a href="#">Termos e Condições</a> e com a <a href="#">Política de Privacidade</a>.
+            </label>
+          </div>
+          <p class="mensagem-erro" id="erro-termos"></p>
+        </div>
+
+        <div class="botoes">
+          <button type="reset" class="btn btn-secundario">Cancelar</button>
+          <button type="submit" class="btn btn-primario">Fazer inscrição</button>
+        </div>
+
+        <p class="sucesso" id="sucesso" role="status" hidden>Inscrição enviada com sucesso!</p>
+      </form>
+    </section>
+
+    <aside class="coluna-arte">
+      <div class="arte">
+        <img class="ilustracao" src="img/Ilustration.png" alt="Estudante sentado sobre livros usando um notebook, ao lado de uma mochila, um videogame e um lápis gigante">
+        <img class="logo" src="img/logo-trilhas-inova.png" alt="Trilhas | Inova Maranhão">
+      </div>
+      <div class="rodape-escuro"></div>
+    </aside>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
